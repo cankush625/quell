@@ -11,6 +11,7 @@
 
 mod backend;
 mod picker;
+pub mod policies;
 
 pub use backend::{Backend, BackendId, InFlightGuard};
 pub use picker::{Outcome, Picker, RequestCtx};
