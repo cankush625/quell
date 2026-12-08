@@ -10,7 +10,7 @@ hot/cold lexicographic rule. Prequal lives inside Google's internal RPC stack.
 quell brings it to an open-source HTTP/gRPC proxy, and ships the
 **simulator and benchmark harness** to show when it wins and when it doesn't.
 
-> Status: early development. See the [roadmap project](https://github.com/cankush625?tab=projects).
+> Status: early development. See the [roadmap project](https://github.com/users/cankush625/projects/9).
 
 ## Layout
 
