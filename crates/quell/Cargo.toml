@@ -1,0 +1,15 @@
+[package]
+name = "quell"
+description = "A probe-based L7 load balancer that balances latency, not load."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[dependencies]
+quell-core.workspace = true
+
+[lints]
+workspace = true

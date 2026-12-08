@@ -1,0 +1,14 @@
+[package]
+name = "quell-core"
+description = "Core load-balancing abstractions for quell: backends, in-flight tracking and the Picker trait."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[dependencies]
+
+[lints]
+workspace = true
