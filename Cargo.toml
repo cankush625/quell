@@ -12,6 +12,7 @@ authors = ["Ankush Chavan"]
 
 [workspace.dependencies]
 quell-core = { path = "crates/quell-core" }
+fastrand = "2"
 
 [workspace.lints.rust]
 unsafe_code = "forbid"

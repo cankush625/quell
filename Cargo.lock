@@ -3,6 +3,12 @@
 version = 4
 
 [[package]]
+name = "fastrand"
+version = "2.5.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "da7c62ceae207dd37ea5b845da6a0696c799f85e97da1ab5b7910be3c1c80223"
+
+[[package]]
 name = "quell"
 version = "0.0.1"
 dependencies = [
@@ -12,3 +18,6 @@ dependencies = [
 [[package]]
 name = "quell-core"
 version = "0.0.1"
+dependencies = [
+ "fastrand",
+]
