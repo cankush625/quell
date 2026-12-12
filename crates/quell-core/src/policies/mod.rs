@@ -1,7 +1,9 @@
 //! Built-in [`Picker`](crate::Picker) implementations.
 
+mod random;
 mod round_robin;
 
+pub use random::Random;
 pub use round_robin::RoundRobin;
 
 #[cfg(test)]
